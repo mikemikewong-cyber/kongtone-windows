@@ -12,11 +12,11 @@ jobs:
       - run: npm install
       - run: npm run dist
       - shell: pwsh
-        run: Get-ChildItem dist/*.exe | Rename-Item -NewName 'KongTone-Setup-1.0.0.exe'
+        run: Get-ChildItem dist/*.exe | Rename-Item -NewName 'KongTone-Setup-1.0.1.exe'
       - uses: actions/upload-artifact@v4
-        with: {name: KongTone-Windows, path: dist/KongTone-Setup-1.0.0.exe}
+        with: {name: KongTone-Windows, path: dist/KongTone-Setup-1.0.1.exe}
       - uses: softprops/action-gh-release@v2
         with:
-          tag_name: v1.0.0
-          name: KongTone Windows v1.0.0
-          files: dist/KongTone-Setup-1.0.0.exe
+          tag_name: v1.0.1
+          name: KongTone Windows v1.0.1
+          files: dist/KongTone-Setup-1.0.1.exe
